@@ -1,0 +1,6 @@
+{
+  "name": "Jungian Fibonacci Lab",
+  "description": "Interactive simulator for the Fibonacci-Jung Transcendent Function phase transition model, Gaussian checkpoint resonance, acoustic sonification, and trajectory analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
